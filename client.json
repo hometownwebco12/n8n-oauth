@@ -1,6 +1,7 @@
 {
   "client_id": "https://hometownwebco12.github.io/n8n-oauth/client.json",
   "client_name": "n8n Reselling",
+  "application_type": "native",
   "client_uri": "https://n8n.io/",
   "redirect_uris": [
     "http://localhost:5678/rest/oauth2-credential/callback"
